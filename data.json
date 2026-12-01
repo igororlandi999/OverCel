@@ -161,5 +161,21 @@
     "saldo_caixa": 145466.93,
     "estoque": 30223.88,
     "dinheiroAplicado": 0
+  },
+  "2026-11": {
+    "vendas_diretas": 198996.9,
+    "marketplaces": 0,
+    "comissoes": 1880.08,
+    "devolucoes": 0,
+    "frete_venda": 3178.4,
+    "simples_pct": 0,
+    "cmv": 140231.45,
+    "pessoal": 2800,
+    "fixas": 0,
+    "administrativas": 0,
+    "dividendos": 0,
+    "saldo_caixa": 0,
+    "estoque": 0,
+    "dinheiroAplicado": 0
   }
 }
